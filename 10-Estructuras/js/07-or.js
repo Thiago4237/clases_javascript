@@ -1,0 +1,11 @@
+const efectivo = 300;
+const credito = 400;
+const disponible = efectivo + credito;
+const total = 600;
+
+if (efectivo > total || credito > total || disponible > total) {
+    console.log("puede pagar")
+}
+else {
+    console.log("no puede pagar");
+}

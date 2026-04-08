@@ -1,0 +1,11 @@
+const meses = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto'];
+
+console.table(meses);
+
+// cuantos elementos tiene el array
+console.log(meses.length);
+
+// iterador con for
+for(let i = 0; i < meses.length; i++) {
+    console.log(meses[i]);
+}
